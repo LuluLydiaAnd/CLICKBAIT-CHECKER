@@ -3,7 +3,7 @@
 Aplikasi untuk mendeteksi judul berita clickbait berbahasa Indonesia, menggunakan Naive Bayes, Logistic Regression, dan SVM. 
 Dataset: CLICK-ID (William & Sari, 2020).
 
-## Anggota Kelompok
+## Anggota Kelompok 3 :
 
 535250061 - Lulu Lydia Andrean
 
