@@ -1,0 +1,11 @@
+# tema app
+[theme]
+base = "light"
+primaryColor = "#D7262E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F4F6"
+textColor = "#16181D"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"

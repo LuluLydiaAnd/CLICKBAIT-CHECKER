@@ -1,0 +1,10 @@
+{
+  "sklearn_version": "1.6.1",
+  "python_version": "3.13.18",
+  "best_model": "Logistic Regression",
+  "n_total": 14970,
+  "n_train": 11976,
+  "n_test": 2994,
+  "n_clickbait": 6279,
+  "n_non_clickbait": 8691
+}

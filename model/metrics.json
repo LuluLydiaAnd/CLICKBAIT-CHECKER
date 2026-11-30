@@ -1,0 +1,62 @@
+{
+  "Naive Bayes": {
+    "accuracy": 0.7592,
+    "precision": 0.7159,
+    "recall": 0.7062,
+    "f1": 0.711,
+    "confusion_matrix": [
+      [
+        1386,
+        352
+      ],
+      [
+        369,
+        887
+      ]
+    ],
+    "best_params": {
+      "clf__alpha": 0.1
+    },
+    "cv_f1": 0.7011
+  },
+  "Logistic Regression": {
+    "accuracy": 0.7963,
+    "precision": 0.7639,
+    "recall": 0.7444,
+    "f1": 0.754,
+    "confusion_matrix": [
+      [
+        1449,
+        289
+      ],
+      [
+        321,
+        935
+      ]
+    ],
+    "best_params": {
+      "clf__C": 1
+    },
+    "cv_f1": 0.748
+  },
+  "SVM": {
+    "accuracy": 0.8013,
+    "precision": 0.7959,
+    "recall": 0.7078,
+    "f1": 0.7493,
+    "confusion_matrix": [
+      [
+        1510,
+        228
+      ],
+      [
+        367,
+        889
+      ]
+    ],
+    "best_params": {
+      "clf__estimator__C": 0.1
+    },
+    "cv_f1": 0.738
+  }
+}
