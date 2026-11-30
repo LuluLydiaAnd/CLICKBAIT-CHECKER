@@ -2,7 +2,6 @@
 # run: streamlit run app.py
 import html
 import json
-from datetime import date
 from pathlib import Path
 
 import joblib
@@ -36,15 +35,6 @@ CONTOH_JUDUL = [
     "gokil bgt sumpeh wkwk",   # buat ngetes input aneh
 ]
 BATAS_RAGU = (0.40, 0.60)   # kalau di range ini, model ragu
-
-HARI = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
-BULAN = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli",
-         "Agustus", "September", "Oktober", "November", "Desember"]
-
-
-def tanggal_hari_ini():
-    d = date.today()
-    return f"{HARI[d.weekday()]}, {d.day} {BULAN[d.month - 1]} {d.year}"
 
 
 def persen(x, desimal=1):
@@ -240,7 +230,7 @@ def html_masthead():
     <p class="kj-logo">{NAMA_SITUS}<span></span></p>
     <div class="kj-slogan">{SLOGAN}</div>
   </div>
-  <div class="kj-tanggal">{tanggal_hari_ini()}<br>Detektor judul berita clickbait</div>
+  <div class="kj-tanggal">Detektor judul berita clickbait</div>
 </div>"""
 
 
@@ -252,7 +242,7 @@ def html_artikel(judul, p, nama_model, bobot):
 <article class="kj-artikel">
   {tag}
   <h2 class="kj-artikel-judul">{isi_judul}</h2>
-  <div class="kj-byline">Dianalisis dengan {nama_model}, {tanggal_hari_ini()}</div>
+  <div class="kj-byline">Dianalisis dengan {nama_model}</div>
   <div class="kj-meter" role="img" aria-label="Peluang clickbait {persen(p)}"><span style="width:{p * 100:.1f}%"></span></div>
   <div class="kj-meter-ket"><span><b>{persen(p)}</b> peluang clickbait</span><span>{persen(1 - p)} berita biasa</span></div>
 </article>"""
