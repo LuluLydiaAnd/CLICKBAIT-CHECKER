@@ -1,8 +1,8 @@
 # Clickbait Checker
 
 Clickbait Checker adalah aplikasi web untuk mendeteksi judul berita clickbait berbahasa Indonesia. Tempel judul berita, dan aplikasi akan memberi tahu seberapa besar peluang judul itu ditulis sekadar untuk memancing klik, lengkap dengan penanda kata mana yang paling memengaruhi hasilnya.
-
 Project ini dibuat untuk memenuhi UAS mata kuliah Machine Learning, Universitas Tarumanagara.
+
 
 ---
 
@@ -175,3 +175,4 @@ Folder `model/` sudah berisi model yang siap dipakai, jadi langkah ini hanya per
 ---
 
 Dataset: CLICK-ID, William & Sari (2020).
+
