@@ -174,5 +174,7 @@ Folder `model/` sudah berisi model yang siap dipakai, jadi langkah ini hanya per
 
 ---
 
-Dataset: CLICK-ID, William & Sari (2020).
-
+Dataset: CLICK-ID (Indonesian Clickbait Headlines), William & Sari (2020).
+Sumber : 
+- https://huggingface.co/datasets/manandey/id_clickbait
+- https://data.mendeley.com/datasets/k42j7x2kpn/1
